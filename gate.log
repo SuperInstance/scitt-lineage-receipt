@@ -1,0 +1,91 @@
+ROOTGATE scitt-lineage-receipt msrv=1.75.0 feat=none src=/home/proart/tmp/wt-grok4-scitt/.research-cache/rnd/scitt-lineage-receipt
+--- prereg sidecars
+PRE-REGISTRATION.md: OK
+--- prereg md hashes
+2fa1cf227d16f9938057fea74a26b4079f4aa1c5fa27c7c534db95bf32bbf847  PRE-REGISTRATION.md
+=== stable_test
+   Compiling weight-journal v0.1.2
+   Compiling honest-core v0.1.2
+   Compiling dyadic-exact v0.1.0
+   Compiling receipt-ledger v0.2.2
+   Compiling determinism-cert v0.2.0
+   Compiling manifest-audit-verifier v0.1.1
+   Compiling weight-journal v0.2.0
+   Compiling scitt-lineage-receipt v0.1.0 (/home/proart/tmp/rootgate/scitt-lineage-receipt)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.05s
+     Running unittests src/lib.rs (target/debug/deps/scitt_lineage_receipt-467ff33e775b5e5d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kill.rs (target/debug/deps/kill-bcb827af55179c12)
+
+running 6 tests
+test a_receipt_without_journal_bytes_is_refused ... ok
+test a_successful_rederivation_can_be_logged ... ok
+test honest_fixture_rederives_inclusion_and_lineage ... ok
+test k3_tampered_journal_under_a_valid_signature_is_refused ... ok
+test k2_replayed_lineage_that_disagrees_with_the_claim_is_refused ... ok
+test k1_forged_inclusion_proof_is_refused ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.36s
+
+   Doc-tests scitt_lineage_receipt
+
+running 1 test
+test src/lib.rs - ReadmeDoctests (line 415) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.05s
+
+stable_test_EXIT=0
+=== msrv_test
+   Compiling weight-journal v0.1.2
+   Compiling dyadic-exact v0.1.0
+   Compiling honest-core v0.1.2
+   Compiling determinism-cert v0.2.0
+   Compiling receipt-ledger v0.2.2
+   Compiling manifest-audit-verifier v0.1.1
+   Compiling weight-journal v0.2.0
+   Compiling scitt-lineage-receipt v0.1.0 (/home/proart/tmp/rootgate/scitt-lineage-receipt)
+    Finished test [unoptimized + debuginfo] target(s) in 9.37s
+     Running unittests src/lib.rs (target/debug/deps/scitt_lineage_receipt-1ee83429df263152)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kill.rs (target/debug/deps/kill-8893ea51748d5fa9)
+
+running 6 tests
+test a_receipt_without_journal_bytes_is_refused ... ok
+test honest_fixture_rederives_inclusion_and_lineage ... ok
+test a_successful_rederivation_can_be_logged ... ok
+test k3_tampered_journal_under_a_valid_signature_is_refused ... ok
+test k2_replayed_lineage_that_disagrees_with_the_claim_is_refused ... ok
+test k1_forged_inclusion_proof_is_refused ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+
+   Doc-tests scitt_lineage_receipt
+
+running 1 test
+test src/lib.rs - ReadmeDoctests (line 415) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.95s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking dyadic-exact v0.1.0
+    Checking honest-core v0.1.2
+    Checking weight-journal v0.1.2
+    Checking determinism-cert v0.2.0
+    Checking receipt-ledger v0.2.2
+    Checking weight-journal v0.2.0
+    Checking manifest-audit-verifier v0.1.1
+    Checking scitt-lineage-receipt v0.1.0 (/home/proart/tmp/rootgate/scitt-lineage-receipt)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.07s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY scitt-lineage-receipt feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0
